@@ -2,7 +2,6 @@
 #include <Wire.h>
 #include <BH1750.h>
 
-// Khởi tạo đối tượng cảm biến
 BH1750 lightMeter;
 
 void setup() {
